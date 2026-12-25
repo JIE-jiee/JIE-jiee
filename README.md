@@ -15,7 +15,7 @@ Structural & earthquake engineering researcher working on OpenSees, rocking self
 
 #### Research & Daily Workflow
 
-- **Structural & Earthquake Engineering:** OpenSees, rocking self-centering structures, precast assembled prestressed concrete (PCaPC), rigid-body kinematics, and near-fault ground motions.
+- **Structural & Earthquake Engineering:** OpenSees, rocking self-centering structures, precast prestressed concrete (PCaPC), rigid-body kinematics, and near-fault ground motions.
 - **Scholarly Tooling:** Python, LaTeX, TypeScript (VS Code extensions), Git, reproducible review workflows.
 - **Publications & Notes:** Full publication list, patents, projects, and field notes live on [jie-jiee.github.io](https://jie-jiee.github.io).
 
