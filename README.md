@@ -1,6 +1,6 @@
 ### Shijie Wang (王世杰)
 
-Structural & bridge earthquake engineering researcher building reproducible LaTeX writing, review, and manuscript-auditing tools.
+Structural & earthquake engineering researcher building reproducible LaTeX writing, review, and manuscript-auditing tools.
 
 [Academic Homepage (EN)](https://jie-jiee.github.io) · [中文主页](https://jie-jiee.github.io/zh/) · [Publications](https://jie-jiee.github.io/publications/) · [ORCID](https://orcid.org/0009-0008-8178-675X)
 
@@ -22,6 +22,6 @@ Structural & bridge earthquake engineering researcher building reproducible LaTe
 <details>
 <summary>中文简介</summary>
 
-结构与桥梁抗震工程研究者，日常围绕 OpenSees、Python、LaTeX 与 TypeScript 开发可复现的学术写作、审阅与论文核查工具；完整论文、专利与震害观察笔记见 [中文主页](https://jie-jiee.github.io/zh/)。
+结构与抗震工程研究者，日常围绕 OpenSees、Python、LaTeX 与 TypeScript 开发可复现的学术写作、审阅与论文核查工具 [中文主页](https://jie-jiee.github.io/zh/)。
 
 </details>
